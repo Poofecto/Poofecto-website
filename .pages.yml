@@ -444,11 +444,3 @@ content:
           - name: text
             label: "Text"
             type: string
-      - name: moments
-        label: "Moments (drag to reorder)"
-        type: object
-        list:
-          collapsible:
-            collapsed: true
-            summary: "{number}"
-        fields:
