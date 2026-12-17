@@ -22,13 +22,43 @@
   }
   fields.forEach(function(field){
     field.addEventListener('blur',function(){validate(field);});
-    field.addEventListener('input',function(){if(attempted||field.hasAttribute('aria-invalid'))validate(field);});
+    field.addEventListener('input',function(){if(attempted||field.hasAttribute('aria-invalid')){validate(field);if(status){status.hidden=true;}}});
   });
+  var note=form.querySelector('.required-note');
+  var status=document.createElement('p');
+  status.className='quote-form-status';
+  status.setAttribute('role','status');
+  status.setAttribute('aria-live','polite');
+  status.hidden=true;
+  if(note){note.insertAdjacentElement('afterend',status)}else{form.prepend(status)}
+  var submitButton=form.querySelector('button[type="submit"]');
   form.addEventListener('submit',function(event){
     attempted=true;
     var firstInvalid=null;
     fields.forEach(function(field){if(!validate(field)&&!firstInvalid)firstInvalid=field;});
-    if(firstInvalid){event.preventDefault();firstInvalid.focus();}
+    if(firstInvalid){
+      event.preventDefault();
+      status.hidden=false;
+      status.className='quote-form-status quote-form-status--error';
+      status.textContent='Please complete the highlighted fields before requesting your quote.';
+      firstInvalid.focus({preventScroll:true});
+      firstInvalid.scrollIntoView({behavior:'smooth',block:'center'});
+      return;
+    }
+    // Valid: let the browser submit the actual POST directly to FormSubmit.
+    // Do not claim success until the third-party service confirms receipt.
+    status.hidden=false;
+    status.className='quote-form-status quote-form-status--sending';
+    status.textContent='Sending your request… You will be taken to a confirmation page.';
+    if(submitButton){submitButton.textContent='Sending request…';submitButton.disabled=true;}
+    // If navigation is blocked, leave an actionable message instead of a stuck spinner.
+    window.setTimeout(function(){
+      if(document.visibilityState==='visible'){
+        if(submitButton){submitButton.disabled=false;submitButton.textContent='Get my free quote';}
+        status.className='quote-form-status quote-form-status--error';
+        status.textContent='Still here? Your request may not have gone through. Please retry, or email poofecto@gmail.com.';
+      }
+    },12000);
   });
 })();
 
