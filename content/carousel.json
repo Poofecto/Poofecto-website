@@ -8,7 +8,23 @@
       "description": "A happy dog, a little sunshine, and a backyard ready for another round of fetch.",
       "link": "",
       "link_text": "",
-      "visible": true
+      "visible": true,
+      "badge_text": "GOOD DOG ENERGY",
+      "overlay_heading": "Good dogs deserve clean yards.",
+      "overlay_subtitle": "Fresh grass. More play. Less cleanup."
+    },
+    {
+      "image": "assets/scooping.jpg",
+      "alt": "PooFecto worker using a rake and yellow dustpan to remove dog waste from a backyard",
+      "title": "Land Mines Cleanup",
+      "category": "Promotions",
+      "description": "A PooFecto cleanup in action: leave the backyard land mines to us.",
+      "link": "",
+      "link_text": "",
+      "visible": true,
+      "badge_text": "LEAVE THE LAND MINES TO US",
+      "overlay_heading": "Backyard cleared. Stress gone.",
+      "overlay_subtitle": "More room to play, less watching every step."
     },
     {
       "image": "assets/hero/german-shepherd.jpg",
@@ -18,7 +34,10 @@
       "description": "A curious face and room to explore. That’s what backyards are for.",
       "link": "",
       "link_text": "",
-      "visible": true
+      "visible": true,
+      "badge_text": "MORE ROOM TO ROAM",
+      "overlay_heading": "A backyard worth exploring.",
+      "overlay_subtitle": "Less mess. More sniffing adventures."
     },
     {
       "image": "assets/hero/corgi-and-lab.jpg",
@@ -28,7 +47,10 @@
       "description": "Two friends, one tennis ball, and plenty of grass to play on.",
       "link": "",
       "link_text": "",
-      "visible": true
+      "visible": true,
+      "badge_text": "DOUBLE THE FETCH",
+      "overlay_heading": "More pups. Less cleanup.",
+      "overlay_subtitle": "You enjoy the playtime. We handle the rest."
     },
     {
       "image": "assets/hero/husky.jpg",
@@ -38,7 +60,10 @@
       "description": "A sunny spot in the yard is sometimes all a dog needs.",
       "link": "",
       "link_text": "",
-      "visible": true
+      "visible": true,
+      "badge_text": "CHILL MODE: ON",
+      "overlay_heading": "The yard is their happy place.",
+      "overlay_subtitle": "Clean grass, sunny naps, zero scooping."
     },
     {
       "image": "assets/hero/french-bulldog-pied.jpg",
@@ -48,7 +73,10 @@
       "description": "Small dog, big personality. Every backyard has a story.",
       "link": "",
       "link_text": "",
-      "visible": true
+      "visible": true,
+      "badge_text": "SMALL DOG. BIG JOY.",
+      "overlay_heading": "Big personality. Clean backyard.",
+      "overlay_subtitle": "Every pup deserves a fresh place to play."
     },
     {
       "image": "assets/hero/boxer.jpg",
@@ -58,7 +86,10 @@
       "description": "A good day for a run around the yard.",
       "link": "",
       "link_text": "",
-      "visible": true
+      "visible": true,
+      "badge_text": "READY, SET, FETCH",
+      "overlay_heading": "More play. Less work.",
+      "overlay_subtitle": "Leave the cleanup to PooFecto!"
     },
     {
       "image": "assets/hero/dachshund.jpg",
@@ -68,7 +99,10 @@
       "description": "There’s always something interesting hiding in the grass.",
       "link": "",
       "link_text": "",
-      "visible": true
+      "visible": true,
+      "badge_text": "SNIFF HAPPENS",
+      "overlay_heading": "Let the sniffs begin.",
+      "overlay_subtitle": "Your dog's adventures, minus the mess."
     },
     {
       "image": "assets/hero/corgi-running.jpg",
@@ -78,7 +112,10 @@
       "description": "Full speed ahead for another backyard adventure.",
       "link": "",
       "link_text": "",
-      "visible": true
+      "visible": true,
+      "badge_text": "ZOOMIES APPROVED",
+      "overlay_heading": "Make room for the zoomies.",
+      "overlay_subtitle": "A cleaner yard means more carefree play."
     },
     {
       "image": "assets/hero/black-lab.jpg",
@@ -88,7 +125,10 @@
       "description": "A clean lawn makes a welcoming space for the whole pack.",
       "link": "",
       "link_text": "",
-      "visible": true
+      "visible": true,
+      "badge_text": "THE GOOD LIFE",
+      "overlay_heading": "Fresh yard. Happy dog.",
+      "overlay_subtitle": "More tail wags, fewer cleanup chores."
     },
     {
       "image": "assets/hero/dalmatian.jpg",
@@ -98,7 +138,10 @@
       "description": "Ready to run, play, and enjoy the sunshine.",
       "link": "",
       "link_text": "",
-      "visible": true
+      "visible": true,
+      "badge_text": "SPOTLESS FOR SPOTS",
+      "overlay_heading": "Good yards deserve great care.",
+      "overlay_subtitle": "We scoop so you can enjoy the sunshine."
     }
   ]
 }

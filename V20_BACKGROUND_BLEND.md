@@ -1,0 +1,1 @@
+V20: Removed the outside near-white canvas from the exact supplied birthday banner without redrawing its artwork or text; background now uses the same cream as pricing and meets the lime-green statement band. Other site sections and Pages CMS fields are unchanged.

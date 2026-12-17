@@ -1,0 +1,1 @@
+V13 restores the V11 Why PooFecto cards EXACTLY as they were. Adds a completely separate editable photo story section below Why PooFecto and above FAQ. Includes the existing scooping.jpg and birthday-pupcake.jpg assets. No live site changes.

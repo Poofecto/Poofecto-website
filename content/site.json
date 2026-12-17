@@ -1,0 +1,193 @@
+{
+  "settings": {
+    "base_visit_price": 15,
+    "additional_dog_price": 5,
+    "announcement": "NOW BOOKING WEEKLY ROUTES IN BAKERSFIELD",
+    "hero_eyebrow": "BAKERSFIELD, CA · LOCAL DOG WASTE REMOVAL",
+    "hero_headline": "A cleaner yard. A happier life.",
+    "hero_description": "Less scooping. More time for what matters. Reliable dog waste removal for Bakersfield backyards—without the hassle.",
+    "price_label": "WEEKLY CLEANUPS FROM",
+    "extra_dog_text": "+$5 per additional dog, per visit",
+    "hero_cta": "Get my free quote",
+    "hero_secondary_cta": "See pricing",
+    "hero_note_1": "No long-term contracts",
+    "hero_note_2": "Weekly, twice-weekly & one-time",
+    "carousel_caption_title": "Good dogs deserve clean yards.",
+    "carousel_caption_detail": "Fresh grass. More play. Less cleanup.",
+    "how_label": "HOW IT WORKS",
+    "how_heading": "Three steps to a cleaner yard.",
+    "pricing_label": "STRAIGHTFORWARD PRICING",
+    "pricing_heading": "Small price. Big relief.",
+    "pricing_intro": "Starting at $15 per weekly visit. Each additional dog adds $5 per visit. Monthly charges depend on your scheduled visits.",
+    "why_label": "WHY POOFECTO!",
+    "why_heading": "The details make the difference.",
+    "faq_label": "FREQUENTLY ASKED QUESTIONS",
+    "faq_heading": "Good questions. Clear answers.",
+    "quote_label": "GET A FREE QUOTE",
+    "quote_heading": "A clean yard starts here.",
+    "quote_description": "Tell us a little about your dogs and neighborhood. We’ll check your area, confirm your price, and help you choose a service day.",
+    "form_heading": "Get your free quote",
+    "form_description": "About a minute to fill out. No obligation.",
+    "service_area": "Bakersfield, California",
+    "contact_email": "poofecto@gmail.com",
+    "facebook_url": "https://www.facebook.com/PooFecto",
+    "how_intro": "Getting your weekends back shouldn't be complicated.",
+    "why_intro": "The little details help make every visit feel effortless.",
+    "faq_intro": "Everything you need to know before booking your first cleanup.",
+    "hero_cta_url": "#quote",
+    "hero_secondary_cta_url": "#pricing",
+    "hero_secondary_cta_visible": true,
+    "hero_note_1_visible": true,
+    "hero_note_2_visible": true,
+    "hero_offer_visible": true,
+    "quote_point_1": "✓ Free, no-obligation quote",
+    "quote_point_2": "✓ No long-term contract",
+    "quote_point_3": "✓ Proudly serving Bakersfield",
+    "form_name_label": "Your name",
+    "form_email_label": "Email address",
+    "form_phone_label": "Phone number",
+    "form_phone_optional": "(required)",
+    "form_area_label": "ZIP code or neighborhood",
+    "form_dogs_label": "How many dogs?",
+    "form_frequency_label": "Which service works for you?",
+    "form_notes_label": "Anything we should know?",
+    "form_notes_optional": "(optional)",
+    "form_name_placeholder": "First and last name",
+    "form_email_placeholder": "you@example.com",
+    "form_phone_placeholder": "(661) 555-1234",
+    "form_area_placeholder": "e.g. 93312 or Riverlakes",
+    "form_notes_placeholder": "Yard size, last cleanup, or anything else we should know",
+    "form_submit_label": "Get my free quote",
+    "form_privacy_note": "For your privacy, don't enter a street address or gate code here. We'll collect access details privately if you book.",
+    "form_frequency_weekly": "Weekly cleanup",
+    "form_frequency_twice": "Twice-weekly cleanup",
+    "form_frequency_once": "One-time cleanup",
+    "form_dog_5plus": "5 or more dogs",
+    "form_followup_note": "We’ll contact you to confirm pricing and availability.",
+    "statement_visible": true,
+    "statement_theme": "lime",
+    "statement_eyebrow": "MORE FETCH. LESS MESS.",
+    "statement_headline": "YOUR DOG MAKES THE MESS. WE MAKE IT DISAPPEAR.",
+    "statement_description": "You handle the belly rubs. We’ll handle the backyard.",
+    "statement_cta": "Get a free quote ↗",
+    "statement_cta_url": "#quote",
+    "how_background": "white",
+    "pricing_background": "cream",
+    "why_background": "white",
+    "faq_background": "cream",
+    "quote_background": "black",
+    "moments_label": "MORE THAN JUST A CLEAN YARD",
+    "moments_heading": "Less dodging. More celebrating.",
+    "moments_intro": "From the dirty work to the little extras, we make backyard life easier.",
+    "moments_visible": false,
+    "birthday_spotlight_visible": true,
+    "birthday_spotlight_label": "A LITTLE EXTRA LOVE",
+    "birthday_spotlight_title": "We remember your dog’s birthday.",
+    "birthday_spotlight_body": "Every pup deserves to feel special. Tell us their birthday and, with your permission and dietary approval, we’ll bring a dog-safe birthday pupcake during their birthday week.",
+    "birthday_spotlight_note": "A little surprise for your best friend. A big smile for you.",
+    "birthday_spotlight_image": "assets/birthday-banner-exact.webp",
+    "birthday_spotlight_alt": "At PooFecto we remember your dog’s birthday. Every good dog deserves a birthday. With your consent we celebrate with a pupcake."
+  },
+  "steps": [
+    {
+      "number": "01",
+      "icon": "",
+      "title": "Tell us about your yard",
+      "description": "Share your neighborhood, number of dogs, and the cleanup schedule you prefer.",
+      "visible": true
+    },
+    {
+      "number": "02",
+      "icon": "",
+      "title": "Get your route day",
+      "description": "We’ll confirm your price and find a convenient recurring service day.",
+      "visible": true
+    },
+    {
+      "number": "03",
+      "icon": "",
+      "title": "Enjoy your yard again",
+      "description": "We scoop, bag the waste into your designated bin, and secure the gate.",
+      "visible": true
+    }
+  ],
+  "features": [
+    {
+      "eyebrow": "CLEAN EQUIPMENT",
+      "title": "Clean tools, every yard.",
+      "description": "We disinfect equipment and boot soles between properties to help limit cross-contamination.",
+      "image": "assets/clean-tools.jpg",
+      "alt": "Cleaning dog waste removal tools",
+      "visible": true
+    },
+    {
+      "eyebrow": "PEACE OF MIND",
+      "title": "A gate check before we go.",
+      "description": "We verify the gate is secured and send a completion photo after service.",
+      "image": "assets/gate-photo-text.jpg",
+      "alt": "A gate secured after a cleanup",
+      "visible": true
+    },
+    {
+      "eyebrow": "A LITTLE EXTRA",
+      "title": "A treat for your pup.",
+      "description": "With your permission, we leave one biscuit per dog in a small bag. You decide whether your dog gets it.",
+      "image": "assets/treat-bags.jpg",
+      "alt": "Individually packaged dog treats",
+      "visible": true
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How does monthly billing work?",
+      "answer": "Your per-visit price is based on the number of dogs. Each month, you are billed for the scheduled visits in that calendar month, usually four or five."
+    },
+    {
+      "question": "Do I need to be home?",
+      "answer": "No. We arrange safe access before your first visit. Please secure your dogs as agreed."
+    },
+    {
+      "question": "Where does the waste go?",
+      "answer": "We bag the waste securely and place it in the designated trash bin on your property. We do not transport waste off-site."
+    },
+    {
+      "question": "Do you offer one-time or twice-weekly service?",
+      "answer": "Yes. Tell us what you need and we will provide a separate quote."
+    },
+    {
+      "question": "What if I have five or more dogs?",
+      "answer": "We can give you a custom quote for five or more dogs."
+    },
+    {
+      "question": "Do you serve my neighborhood?",
+      "answer": "We are building weekly routes in Bakersfield. Send your ZIP code or neighborhood and we will confirm service availability."
+    },
+    {
+      "question": "Are the dog treats required?",
+      "answer": "No. Treats are opt-in, and we ask about allergies and restrictions first."
+    }
+  ],
+  "benefits": [
+    {
+      "visible": true,
+      "icon": "check",
+      "text": "Thoughtful, reliable service"
+    },
+    {
+      "visible": true,
+      "icon": "sparkle",
+      "text": "Clean tools, every yard"
+    },
+    {
+      "visible": true,
+      "icon": "shield",
+      "text": "Gate checked after service"
+    },
+    {
+      "visible": true,
+      "icon": "home",
+      "text": "Locally operated"
+    }
+  ],
+  "moments": []
+}

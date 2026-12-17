@@ -1,0 +1,9 @@
+POOFECTO! CAROUSEL PREVIEW FIX
+
+1. Double-click index.html in this folder.
+2. The carousel will show all 10 bundled pictures even on a local file:// preview.
+3. Use previous / pause / next at the upper-right of the photo.
+4. When deployed on GitHub Pages, the website uses content/carousel.json, which remains editable using Pages CMS.
+5. If you add/remove/reorder images in Pages CMS, the published website updates automatically. For a NEW offline ZIP preview, the bundled list would need regenerating; the CMS remains the live source of truth.
+
+This is a preview repair, not a final visual redesign. Do not replace the live site yet.
