@@ -344,3 +344,9 @@ body{overflow-x:clip}
   height: auto;
 }
 .birthday-spotlight + .statement-band { margin-top: 0; }
+
+/* Quote form: visible feedback on mobile and desktop, without changing page design. */
+.form-card .quote-form-status{display:block;border-radius:10px;padding:12px 14px;margin:8px 0 16px;font-size:13px;font-weight:750;line-height:1.5}
+.form-card .quote-form-status[hidden]{display:none}
+.form-card .quote-form-status--error{background:#fff1f0;color:#a91e1e;border:1px solid #f1b8b8}
+.form-card .quote-form-status--sending{background:#eaffc1;color:#143a29;border:1px solid #b1e777}
