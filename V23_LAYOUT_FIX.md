@@ -1,0 +1,1 @@
+V23: Removed negative-margin overlap that covered the pricing calculator's Request a free quote button. Removed outer transparent pixels around the exact approved birthday banner without changing visible artwork. Reduced pricing bottom padding to zero and kept birthday/statement sections adjoining.

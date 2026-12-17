@@ -1,3 +1,6 @@
+settings:
+  content:
+    merge: true
 
 media:
   input: assets/uploads
@@ -82,4 +85,365 @@ content:
             type: string
           - name: link_text
             label: Optional link text
+            type: string
+          - name: badge_text
+            label: Lime badge text
+            type: string
+          - name: overlay_heading
+            label: White card headline
+            type: string
+          - name: overlay_subtitle
+            label: White card subtitle
+            type: string
+
+  - name: website
+    label: Website Content and Pricing
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: settings
+        label: Headlines, Offers, Form and Section Options
+        type: object
+        fields:
+          - name: base_visit_price
+            label: "Base Visit Price"
+            type: number
+          - name: additional_dog_price
+            label: "Additional Dog Price"
+            type: number
+          - name: announcement
+            label: "Announcement"
+            type: string
+          - name: hero_eyebrow
+            label: "Hero Eyebrow"
+            type: string
+          - name: hero_headline
+            label: "Hero Headline"
+            type: string
+          - name: hero_description
+            label: "Hero Description"
+            type: text
+          - name: price_label
+            label: "Price Label"
+            type: string
+          - name: extra_dog_text
+            label: "Extra Dog Text"
+            type: string
+          - name: hero_cta
+            label: "Hero Cta"
+            type: string
+          - name: hero_secondary_cta
+            label: "Hero Secondary Cta"
+            type: string
+          - name: hero_note_1
+            label: "Hero Note 1"
+            type: string
+          - name: hero_note_2
+            label: "Hero Note 2"
+            type: string
+          - name: carousel_caption_title
+            label: "Carousel Caption Title"
+            type: string
+          - name: carousel_caption_detail
+            label: "Carousel Caption Detail"
+            type: string
+          - name: how_label
+            label: "How Label"
+            type: string
+          - name: how_heading
+            label: "How Heading"
+            type: string
+          - name: pricing_label
+            label: "Pricing Label"
+            type: string
+          - name: pricing_heading
+            label: "Pricing Heading"
+            type: string
+          - name: pricing_intro
+            label: "Pricing Intro"
+            type: text
+          - name: why_label
+            label: "Why Label"
+            type: string
+          - name: why_heading
+            label: "Why Heading"
+            type: string
+          - name: faq_label
+            label: "Faq Label"
+            type: string
+          - name: faq_heading
+            label: "Faq Heading"
+            type: string
+          - name: quote_label
+            label: "Quote Label"
+            type: string
+          - name: quote_heading
+            label: "Quote Heading"
+            type: string
+          - name: quote_description
+            label: "Quote Description"
+            type: text
+          - name: form_heading
+            label: "Form Heading"
+            type: string
+          - name: form_description
+            label: "Form Description"
+            type: string
+          - name: service_area
+            label: "Service Area"
+            type: string
+          - name: contact_email
+            label: "Contact Email"
+            type: string
+          - name: facebook_url
+            label: "Facebook Url"
+            type: string
+          - name: how_intro
+            label: "How Intro"
+            type: string
+          - name: why_intro
+            label: "Why Intro"
+            type: string
+          - name: faq_intro
+            label: "Faq Intro"
+            type: string
+          - name: hero_cta_url
+            label: "Hero Cta Url"
+            type: string
+          - name: hero_secondary_cta_url
+            label: "Hero Secondary Cta Url"
+            type: string
+          - name: hero_secondary_cta_visible
+            label: "Hero Secondary Cta Visible"
+            type: boolean
+          - name: hero_note_1_visible
+            label: "Hero Note 1 Visible"
+            type: boolean
+          - name: hero_note_2_visible
+            label: "Hero Note 2 Visible"
+            type: boolean
+          - name: hero_offer_visible
+            label: "Hero Offer Visible"
+            type: boolean
+          - name: quote_point_1
+            label: "Quote Point 1"
+            type: string
+          - name: quote_point_2
+            label: "Quote Point 2"
+            type: string
+          - name: quote_point_3
+            label: "Quote Point 3"
+            type: string
+          - name: form_name_label
+            label: "Form Name Label"
+            type: string
+          - name: form_email_label
+            label: "Form Email Label"
+            type: string
+          - name: form_phone_label
+            label: "Form Phone Label"
+            type: string
+          - name: form_phone_optional
+            label: "Form Phone Optional"
+            type: string
+          - name: form_area_label
+            label: "Form Area Label"
+            type: string
+          - name: form_dogs_label
+            label: "Form Dogs Label"
+            type: string
+          - name: form_frequency_label
+            label: "Form Frequency Label"
+            type: string
+          - name: form_notes_label
+            label: "Form Notes Label"
+            type: string
+          - name: form_notes_optional
+            label: "Form Notes Optional"
+            type: string
+          - name: form_name_placeholder
+            label: "Form Name Placeholder"
+            type: string
+          - name: form_email_placeholder
+            label: "Form Email Placeholder"
+            type: string
+          - name: form_phone_placeholder
+            label: "Form Phone Placeholder"
+            type: string
+          - name: form_area_placeholder
+            label: "Form Area Placeholder"
+            type: string
+          - name: form_notes_placeholder
+            label: "Form Notes Placeholder"
+            type: string
+          - name: form_submit_label
+            label: "Form Submit Label"
+            type: string
+          - name: form_privacy_note
+            label: "Form Privacy Note"
+            type: text
+          - name: form_frequency_weekly
+            label: "Form Frequency Weekly"
+            type: string
+          - name: form_frequency_twice
+            label: "Form Frequency Twice"
+            type: string
+          - name: form_frequency_once
+            label: "Form Frequency Once"
+            type: string
+          - name: form_dog_5plus
+            label: "Form Dog 5plus"
+            type: string
+          - name: form_followup_note
+            label: "Form Followup Note"
+            type: string
+          - name: statement_visible
+            label: "Statement Visible"
+            type: boolean
+          - name: statement_theme
+            label: "Statement Theme"
+            type: string
+          - name: statement_eyebrow
+            label: "Statement Eyebrow"
+            type: string
+          - name: statement_headline
+            label: "Statement Headline"
+            type: string
+          - name: statement_description
+            label: "Statement Description"
+            type: string
+          - name: statement_cta
+            label: "Statement Cta"
+            type: string
+          - name: statement_cta_url
+            label: "Statement Cta Url"
+            type: string
+          - name: how_background
+            label: "How Background"
+            type: string
+          - name: pricing_background
+            label: "Pricing Background"
+            type: string
+          - name: why_background
+            label: "Why Background"
+            type: string
+          - name: faq_background
+            label: "Faq Background"
+            type: string
+          - name: quote_background
+            label: "Quote Background"
+            type: string
+          - name: moments_label
+            label: "Moments Label"
+            type: string
+          - name: moments_heading
+            label: "Moments Heading"
+            type: string
+          - name: moments_intro
+            label: "Moments Intro"
+            type: string
+          - name: moments_visible
+            label: "Moments Visible"
+            type: boolean
+          - name: birthday_spotlight_visible
+            label: "Birthday Spotlight Visible"
+            type: boolean
+          - name: birthday_spotlight_label
+            label: "Birthday Spotlight Label"
+            type: string
+          - name: birthday_spotlight_title
+            label: "Birthday Spotlight Title"
+            type: string
+          - name: birthday_spotlight_body
+            label: "Birthday Spotlight Body"
+            type: text
+          - name: birthday_spotlight_note
+            label: "Birthday Spotlight Note"
+            type: string
+          - name: birthday_spotlight_image
+            label: "Birthday Spotlight Image"
+            type: image
+          - name: birthday_spotlight_alt
+            label: "Birthday Spotlight Alt"
+            type: text
+      - name: steps
+        label: "Steps (drag to reorder)"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: number
+            label: "Number"
+            type: string
+          - name: icon
+            label: "Icon"
+            type: string
+          - name: title
+            label: "Title"
+            type: string
+          - name: description
+            label: "Description"
+            type: string
+          - name: visible
+            label: "Visible"
+            type: boolean
+      - name: features
+        label: "Features (drag to reorder)"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: eyebrow
+            label: "Eyebrow"
+            type: string
+          - name: title
+            label: "Title"
+            type: string
+          - name: description
+            label: "Description"
+            type: string
+          - name: image
+            label: "Image"
+            type: image
+          - name: alt
+            label: "Alt"
+            type: string
+          - name: visible
+            label: "Visible"
+            type: boolean
+      - name: faqs
+        label: "Faqs (drag to reorder)"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{question}"
+        fields:
+          - name: question
+            label: "Question"
+            type: string
+          - name: answer
+            label: "Answer"
+            type: text
+      - name: benefits
+        label: "Benefits (drag to reorder)"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{text}"
+        fields:
+          - name: visible
+            label: "Visible"
+            type: boolean
+          - name: icon
+            label: "Icon"
+            type: string
+          - name: text
+            label: "Text"
             type: string

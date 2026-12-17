@@ -1,0 +1,8 @@
+POOFECTO! PER-SLIDE CAROUSEL EDITOR
+
+The lime GOOD DOG ENERGY tag and the white Good dogs deserve clean yards card are NOW independently editable per photo in Pages CMS.
+
+For local preview: open index.html. You will see customized text change as the slideshow advances.
+For actual CMS: publish these files to the GitHub repository first, then visit https://pagescms.org, open Homepage Carousel — Photos, Badges & Captions, and edit any slide.
+
+Never upload the zip file itself to your repository; upload its extracted contents.

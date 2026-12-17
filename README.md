@@ -1,3 +1,5 @@
+**LATEST: See EDITOR_GUIDE.md for the editable premium redesign. The prior README below describes the older site and is kept for historical reference.**
+
 # PooFecto! website
 
 Static site for GitHub Pages. No build step and no dependencies, except Google Fonts (Outfit and DM Sans) loaded from fonts.googleapis.com.

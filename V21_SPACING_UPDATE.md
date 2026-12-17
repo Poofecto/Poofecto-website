@@ -1,0 +1,1 @@
+Moved the birthday banner visually closer to the bottom of the pricing/calculator cards by reducing only the pricing section bottom padding; all image artwork, copy, carousel and CMS fields are unchanged.
