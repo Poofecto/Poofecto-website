@@ -50,11 +50,11 @@
     status.hidden=false;
     status.className='quote-form-status quote-form-status--sending';
     status.textContent='Sending your request… You will be taken to a confirmation page.';
-    if(submitButton){submitButton.textContent='Sending request…';submitButton.disabled=true;}
+    if(submitButton){submitButton.textContent='Sending request…';}
     // If navigation is blocked, leave an actionable message instead of a stuck spinner.
     window.setTimeout(function(){
       if(document.visibilityState==='visible'){
-        if(submitButton){submitButton.disabled=false;submitButton.textContent='Get my free quote';}
+        if(submitButton){submitButton.textContent='Get my free quote';}
         status.className='quote-form-status quote-form-status--error';
         status.textContent='Still here? Your request may not have gone through. Please retry, or email poofecto@gmail.com.';
       }
